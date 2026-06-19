@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Light Decor | Timeless Handmade Candles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2 family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- DESIGN TOKENS & INTEGRATED COLOR PALETTE --- */
+        :root {
+    /* Main Background & Theme Levels */
+    --bg-primary: #FF9E8A;       /* Warm Peach / Coral Pink */
+    --bg-secondary: #FFD4BE;     /* Soft Apricot Cream */
+    --bg-card: #FFFFFF;
+    
+    /* Accent Tones (Gradating Peach to Warm Vanilla Cream) */
+    --accent-lightpink: #FFC0A4; /* Medium Pastel Peach */
+    --accent-rose: #FFD4BE;      /* Soft Apricot Cream */
+    --accent-coral: #FFF0CE;     /* Warm Buttercream / Soft Vanilla */
+    
+    /* Text & Readability (Adjusted for high contrast against warm undertones) */
+    --text-main: #2D1E1B;        /* Deep Espresso / Charcoal Brown */
+    --text-muted: #66534E;       /* Muted Earthy Terracotta */
+    
+    /* Transparency & Glassmorphism Filters */
+    --white-glass: rgba(255, 255, 255, 0.7);
+    --border-glass: rgba(255, 255, 255, 0.4);
+    --font-main: 'Courier New', monospace;
+    --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    --shadow-3d: 0 15px 35px rgba(45, 30, 27, 0.04), 0 5px 15px rgba(45, 30, 27, 0.02);
+    --shadow-3d-hover: 0 20px 40px rgba(45, 30, 27, 0.08);
+    
+    /* Glassmorphism Tokens for Reviews */
+    --glass-bg: rgba(255, 255, 255, 0.45);
+    --glass-border: rgba(255, 255, 255, 0.6);
+    --radius-card: 24px;
+    --shadow-soft: 0 10px 30px rgba(45, 30, 27, 0.04);
+    --text-dark: #2D1E1B;
+    --text-mid: #66534E;
+    --deep-rose: #FF9E8A;        /* Replaced with Warm Peach */
+    --blush: #FFC0A4;            /* Replaced with Medium Pastel Peach */
+    --peach: #FFD4BE;            /* Replaced with Soft Apricot Cream */
+}
+        /* --- GLOBAL BASE STYLES --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: var(--font-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.25;
+            letter-spacing: -0.01em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            /* Layout & Alignment */
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            
+            /* Sizing & Spacing */
+            padding: 14px 28px;
+            border-radius: 50px; /* Gives it the perfect pill shape */
+            
+            /* Typography */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            
+            /* Colors based on your image */
+            background-color: #FF9A86; /* The primary pastel pink color */
+            color: #2C2C2C;            /* The dark gray/off-black for the text */
+            
+            /* The subtle 3D bottom shadow edge */
+            box-shadow: 0px 5px 0px #E27F6B; 
+            
+            /* Smooth hover transition */
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+        .instagram-dm-button {
+            /* Layout & Alignment */
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            
+            /* Sizing & Spacing */
+            padding: 14px 28px;
+            border-radius: 50px; /* Gives it the perfect pill shape */
+            
+            /* Typography */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            
+            /* Colors based on your image */
+            background-color: #FF9A86; /* The primary pastel pink color */
+            color: #2C2C2C;            /* The dark gray/off-black for the text */
+            
+            /* The subtle 3D bottom shadow edge */
+            box-shadow: 0px 5px 0px #E27F6B; 
+            
+            /* Smooth hover transition */
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+            }
+
+            /* The SVG Icon sizing */
+            .ig-icon {
+            width: 22px;
+            height: 22px;
+            }
+
+            /* Interactive Hover Effects */
+            .instagram-dm-button:hover {
+            background-color: #FFAB9A;
+            transform: translateY(1px);
+            box-shadow: 0px 4px 0px #E27F6B;
+            }
+
+            .instagram-dm-button:active {
+            transform: translateY(4px);
+            box-shadow: 0px 4px 0px #E27F6B;
+            }
+
+        .btn-primary {
+            /* Layout & Alignment */
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            
+            /* Sizing & Spacing */
+            padding: 14px 28px;
+            border-radius: 50px; /* Gives it the perfect pill shape */
+            
+            /* Typography */
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            
+            /* Colors based on your image */
+            background-color: #FF9A86; /* The primary pastel pink color */
+            color: #2C2C2C;            /* The dark gray/off-black for the text */
+            
+            /* The subtle 3D bottom shadow edge */
+            box-shadow: 0px 5px 0px #E27F6B; 
+            
+            /* Smooth hover transition */
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #FFAB9A;
+            transform: translateY(1px);
+            box-shadow: 0px 4px 0px #E27F6B;
+        }
+
+        /* Active Press Feedback Click */
+        .btn-primary:active,
+        button:active {
+        transform: translateY(4px);
+        box-shadow: 0px 1px 0px #E59393;  
+        }
+
+        .btn-secondary {
+            /* Layout & Alignment */
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            
+            /* Sizing & Spacing */
+            padding: 14px 28px;
+            border-radius: 50px; /* Gives it the perfect pill shape */
+            
+            /* Typography */
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            
+            /* Colors based on your image */
+            background-color: #FF9A86; /* The primary pastel pink color */
+            color: #2C2C2C;            /* The dark gray/off-black for the text */
+            
+            /* The subtle 3D bottom shadow edge */
+            box-shadow: 0px 5px 0px #E27F6B; 
+            
+            /* Smooth hover transition */
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background-color: #FFAB9A;
+            transform: translateY(1px);
+            box-shadow: 0px 4px 0px #E27F6B;
+        }
+
+        .btn-insta {
+            /* Layout & Alignment */
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            
+            /* Sizing & Spacing */
+            padding: 14px 28px;
+            border-radius: 50px; /* Gives it the perfect pill shape */
+            
+            /* Typography */
+            font-size: 18px;
+            font-weight: 500;
+            text-decoration: none;
+            
+            /* Colors based on your image */
+            background-color: #FF9A86; /* The primary pastel pink color */
+            color: #2C2C2C;            /* The dark gray/off-black for the text */
+            
+            /* The subtle 3D bottom shadow edge */
+            box-shadow: 0px 5px 0px #E27F6B; 
+            
+            /* Smooth hover transition */
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+
+        .btn-insta:hover {
+            background-color: #FFAB9A;
+            transform: translateY(1px);
+            box-shadow: 0px 4px 0px #E27F6B;
+        }
+
+        /* --- SCROLL ANIMATION CLASSES --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: var(--white-glass);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-glass);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1.25rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            position: relative;
+            z-index: 1010;
+        }
+
+        .logo::after {
+            content: '✨';
+            font-size: 0.8rem;
+            position: absolute;
+            top: -2px;
+            right: -16px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--text-main);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Menu Toggle Button */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 1010;
+            padding: 4px;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 26px;
+            height: 2px;
+            background-color: var(--text-main);
+            transition: var(--transition-smooth);
+        }
+
+        /* Open state for toggle lines */
+        .menu-toggle.open span:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .menu-toggle.open span:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-toggle.open span:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+
+        /* --- SECTION 1: HERO --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem 2rem;
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+            position: relative;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-title {
+            font-size: clamp(2.2rem, 5vw, 4.2rem);
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            font-weight: 900;
+        }
+
+        .hero-desc {
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 550px;
+            border-radius: 40px;
+            box-shadow: var(--shadow-3d);
+            transition: var(--transition-smooth);
+            border: 4px solid #FFFFFF;
+        }
+
+        .hero-image-wrapper:hover .hero-img {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-3d-hover);
+        }
+
+        /* --- SECTION 2: CATALOG (FLAT STYLE) --- */
+        .catalog {
+            padding: 7rem 2rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            margin-bottom: 0.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--text-muted);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem 2rem;
+        }
+
+        .product-card {
+            background-color: var(--bg-card);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-3d);
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(44, 37, 32, 0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-3d-hover);
+        }
+
+        .product-img-holder {
+            position: relative;
+            overflow: hidden;
+            height: 380px;
+            background-color: var(--bg-secondary);
+        }
+
+        .product-img-holder img {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .product-card:hover .product-img-holder img {
+            transform: scale(1.04);
+        }
+
+        .product-info {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.75rem;
+            gap: 10px;
+        }
+
+        .product-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .product-price {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .product-desc {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+            flex-grow: 1;
+        }
+
+        .product-card .btn {
+            width: 100%;
+        }
+
+        /* --- SECTION 3: OUR STORY --- */
+        /* ========================================== */
+        /* OUR STORY STYLING               */
+        /* ========================================== */
+
+        .story-section {
+        padding: 100px 5%;
+        background-color: var(--bg-secondary);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        }
+
+        .story-container {
+        max-width: 1200px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        }
+
+        /* Typography Column styling */
+        .story-text-content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        }
+
+        .story-tagline {
+        font-family: var(--font-main);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        }
+
+        .story-heading {
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.2;
+        color: var(--text-main);
+        font-weight: 400;
+        }
+
+        .story-paragraph {
+        color: var(--text-muted);
+        line-height: 1.7;
+        font-size: 1.05rem;
+        }
+
+        .story-action {
+        margin-top: 15px;
+        }
+
+        /* Graphic Overlay Layout styles */
+        .story-graphic-display {
+        position: relative;
+        width: 100%;
+        height: 520px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        }
+
+        .story-img-frame {
+        position: absolute;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: var(--shadow-3d);
+        transition: var(--transition-smooth);
+        }
+
+        .story-img-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Offset Layer Layout Positioning */
+        .primary-frame {
+        width: 65%;
+        height: 420px;
+        left: 0;
+        top: 0;
+        z-index: 2;
+        border: 1px solid var(--border-glass);
+        }
+
+        .secondary-frame {
+        width: 55%;
+        height: 340px;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        border: 4px solid var(--bg-card); /* Frame separation boundary */
+        }
+
+        /* Sophisticated interactive effects */
+        .story-graphic-display:hover .primary-frame {
+        transform: translate(-10px, -5px) rotate(-1deg);
+        box-shadow: var(--shadow-3d-hover);
+        }
+
+        .story-graphic-display:hover .secondary-frame {
+        transform: translate(15px, 10px) rotate(2deg);
+        }
+
+        .story-img-frame:hover img {
+        transform: scale(1.04);
+        }
+
+        /* Responsive Fluid Adjustments */
+        @media (max-width: 968px) {
+        .story-container {
+            grid-template-columns: 1fr;
+            gap: 50px;
+        }
+        
+        .story-graphic-display {
+            height: 460px;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+        
+        .primary-frame {
+            height: 380px;
+        }
+
+        .secondary-frame {
+            height: 300px;
+        }
+        }
+
+        @media (max-width: 480px) {
+        .story-section {
+            padding: 70px 20px;
+        }
+        
+        .story-graphic-display {
+            height: 360px;
+        }
+        
+        .primary-frame {
+            height: 290px;
+            width: 70%;
+        }
+
+        .secondary-frame {
+            height: 220px;
+            width: 60%;
+        }
+        }
+
+        /* --- SECTION 4: REVIEWS MARQUEE --- */
+        #reviews {
+            padding: 100px 5%;
+            background: linear-gradient(180deg, #fce8f4 0%, var(--bg-secondary) 50%, #f0e8fc 100%);
+            overflow: hidden;
+        }
+
+        .reviews-header {
+            text-align: center;
+            margin-bottom: 52px;
+        }
+
+        .reviews-track-wrap {
+            overflow: hidden;
+            position: relative;
+        }
+
+        .reviews-track-wrap::before,
+        .reviews-track-wrap::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 80px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .reviews-track-wrap::before { 
+            left: 0; 
+            background: linear-gradient(to right, #f5e2f5, transparent); 
+        }
+        .reviews-track-wrap::after { 
+            right: 0; 
+            background: linear-gradient(to left, #ece4f8, transparent); 
+        }
+
+        .reviews-track {
+            display: flex;
+            gap: 24px;
+            animation: scrollLeft 28s linear infinite;
+            width: max-content;
+        }
+
+        .reviews-track:hover { 
+            animation-play-state: paused; 
+        }
+
+        @keyframes scrollLeft {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .review-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-card);
+            padding: 28px 28px 24px;
+            width: 310px;
+            flex-shrink: 0;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.2s;
+        }
+
+        .review-card:hover { 
+            transform: translateY(-6px); 
+        }
+
+        .review-top {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .review-avatar {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .av1 { background: linear-gradient(135deg, var(--blush), var(--peach)); }
+        .av2 { background: linear-gradient(135deg, #f0e8fc, var(--blush)); }
+        .av3 { background: linear-gradient(135deg, #e8fcf5, #f0e8fc); }
+
+        .review-name {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+
+        .review-stars {
+            color: #F5A623;
+            font-size: 0.85rem;
+            margin-top: 2px;
+        }
+
+        .review-text {
+            font-size: 0.85rem;
+            color: var(--text-mid);
+            line-height: 1.7;
+        }
+
+        /* --- SECTION 5: FAQ ACCORDION --- */
+        #faq {
+            padding: 100px 5%;
+            background: linear-gradient(180deg, var(--bg-primary) 0%, #fdf4f4 100%);
+        }
+
+        .faq-inner {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .faq-header {
+            text-align: center;
+            margin-bottom: 52px;
+        }
+
+        .faq-item {
+            background: var(--bg-card);
+            border-radius: 18px;
+            margin-bottom: 14px;
+            box-shadow: var(--shadow-soft);
+            overflow: hidden;
+            border: 1px solid rgba(249, 198, 198, 0.3);
+        }
+
+        .faq-question {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 22px 26px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.92rem;
+            color: var(--text-dark);
+            user-select: none;
+            gap: 16px;
+        }
+
+        .faq-question:hover { color: var(--deep-rose); }
+
+        .faq-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--blush), var(--peach));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1rem;
+            color: var(--deep-rose);
+            transition: transform 0.35s ease;
+        }
+
+        .faq-item.open .faq-icon { transform: rotate(180deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.3s ease;
+            font-size: 0.88rem;
+            color: var(--text-mid);
+            line-height: 1.8;
+            padding: 0 26px;
+        }
+
+        .faq-item.open .faq-answer {
+            max-height: 240px;
+            padding: 0 26px 22px;
+        }
+
+        /* --- SECTION 6: CONTACTS & FOOTER --- */
+        .footer {
+            background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+            color: var(--text-main);
+            padding: 6rem 2rem 2rem 2rem;
+        }
+
+        .footer-cta-block {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 5rem auto;
+            border-bottom: 1px solid rgba(44, 37, 32, 0.1);
+            padding-bottom: 5rem;
+        }
+
+        .footer-cta-title {
+            font-size: clamp(1.8rem, 4vw, 3.5rem);
+            margin-bottom: 2rem;
+            font-weight: 900;
+        }
+
+        .footer-cta-actions {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+        }
+
+        .contact-form-wrapper h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .contact-form .full-width {
+            grid-column: span 2;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1.1rem;
+            background-color: var(--bg-card);
+            border: 1px solid rgba(44, 37, 32, 0.15);
+            border-radius: 12px;
+            color: var(--text-main);
+            font-family: var(--font-main);
+            font-size: 0.9rem;
+            transition: var(--transition-smooth);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent-rose);
+            box-shadow: 0 0 0 4px rgba(253, 172, 172, 0.2);
+        }
+
+        textarea.form-input {
+            height: 140px;
+            resize: none;
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .brand-meta h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            font-weight: 900;
+        }
+
+        .brand-meta p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-details {
+            list-style: none;
+        }
+
+        .contact-details li {
+            margin-bottom: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-main);
+        }
+
+        .contact-details i {
+            color: var(--accent-coral);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 1px solid rgba(44, 37, 32, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-main);
+            transition: var(--transition-smooth);
+        }
+
+        .social-icon:hover {
+            background-color: var(--text-main);
+            color: #FFFFFF;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-3d-hover);
+        }
+
+        .bottom-bar {
+            max-width: 1200px;
+            margin: 5rem auto 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(44, 37, 32, 0.08);
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* --- ADVANCED MOBILE RESPONSIVE MEDIA QUERIES --- */
+        @media (max-width: 992px) {
+            .menu-toggle {
+                display: flex; /* Show Hamburger */
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background-color: var(--bg-primary);
+                box-shadow: -10px 0 30px rgba(0, 0, 0, 0.05);
+                flex-direction: column;
+                padding: 7rem 2rem 2rem 2rem;
+                gap: 2rem;
+                transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+                z-index: 1005;
+            }
+
+            .nav-menu.open {
+                right: 0;
+            }
+
+            .hero-container, .story-container, .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3.5rem;
+            }
+
+            .hero-image-wrapper {
+                order: -1;
+            }
+
+            .hero-img {
+                height: 400px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .catalog-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 2rem 1.5rem;
+            }
+            .product-img-holder {
+                height: 320px;
+            }
+            .footer {
+                padding: 4rem 1.5rem 2rem 1.5rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .nav-container {
+                padding: 1rem 1.5rem;
+            }
+            .hero {
+                padding: 7rem 1.5rem 3rem 1.5rem;
+            }
+            .catalog {
+                padding: 5rem 1.5rem;
+            }
+            .story {
+                padding: 5rem 1.5rem;
+            }
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+            .contact-form .full-width {
+                grid-column: span 1;
+            }
+            .hero-actions, .footer-cta-actions {
+                flex-direction: column;
+                width: 100%;
+                gap: 0.8rem;
+            }
+            .btn {
+                width: 100%;
+            }
+            .bottom-bar {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+            .faq-question {
+                padding: 18px 20px;
+                font-size: 0.88rem;
+            }
+            .faq-answer {
+                padding: 0 20px;
+            }
+            .faq-item.open .faq-answer {
+                padding: 0 20px 18px;
+                max-height: 300px; /* Account for extra mobile vertical spacing */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">House Light Decor</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#catalog" class="nav-link">Catalog</a></li>
+                <li><a href="#story" class="nav-link">Our Story</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="mobile-only-cta" style="margin-top: 1rem; display: none;">
+                    <a href="https://www.instagram.com/houselightdecor/" target="_blank" class="btn btn-insta" style="width: 100%; padding: 0.7rem;"><i class="fab fa-instagram"></i> Instagram</a>
+                </li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="https://ig.me/m/webaura_iii" class="instagram-dm-button" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="ig-icon">
+                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 3H8a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h8a5 5 0 0 0 5-5V8a5 5 0 0 0-5-5M12 8a4 4 0 1 1 0 8a4 4 0 0 1 0-8m5.5-.5v.01"/>
+            </svg>
+            DM to Order
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content reveal">
+                    <h1 class="hero-title">Timeless Candles for <br>Modern Homes 🕯 </h1>
+                    <p class="hero-desc">Handcrafted in New Delhi, India. Elevate your space with customized, artisan luxury candles made for moments, events, and corporate gifting.</p>
+                    <div class="hero-actions">
+                        <a href="#catalog" class="btn btn-primary">Explore Catalog</a>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order Now</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal">
+                    <img src="frontimg.jpg" alt="Cozy Candle Showcase" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="catalog">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Creations</span>
+                <h2 class="section-title">The Curated Catalog</h2>
+            </div>
+            
+            <div class="catalog-grid">
+                <div class="product-card reveal">
+                    <div class="product-img-holder">
+                        <img src="2.jpg" alt="Rose Teddy Bear Candle">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Rose Teddy Bear Candle</h3>
+                            <span class="product-price">₹1,199</span>
+                        </div>
+                        <p class="product-desc">Adorable textured rose-patterned bear holding a heart. Perfect for gifting.</p>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order via DM</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img-holder">
+                        <img src="3.jpg" alt="Satin Bloom Peony Candle">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Satin Bloom Peony Candle</h3>
+                            <span class="product-price">₹1,350</span>
+                        </div>
+                        <p class="product-desc">Intricately detailed blooming floral candle set on a silky, elegant bed.</p>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order via DM</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img-holder">
+                        <img src="4.jpg" alt="Ribbed Pastel Daisy Cup">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Ribbed Pastel Daisy Cup</h3>
+                            <span class="product-price">₹899</span>
+                        </div>
+                        <p class="product-desc">Charming daisy embedded candles in beautiful ribbed pastel ceramic holders.</p>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order via DM</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img-holder">
+                        <img src="5.jpg" alt="Classic Ribbon Glass Jar">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Classic Ribbon Glass Jar</h3>
+                            <span class="product-price">₹799</span>
+                        </div>
+                        <p class="product-desc">Minimalist and clean aesthetic glass jar candle finished with a beautiful silky bow.</p>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order via DM</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img-holder">
+                        <img src="6.jpg" alt="Dried Flower Blossom Jar">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Dried Flower Blossom Jar</h3>
+                            <span class="product-price">₹999</span>
+                        </div>
+                        <p class="product-desc">Infused with delicate dried flower petals for a natural, botanical aura.</p>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order via DM</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img-holder">
+                        <img src="Purple Candle Wax Flower.jpg" alt="Ethereal Pastel Pillar Set">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-header">
+                            <h3 class="product-title">Ethereal Pastel Pillar Set</h3>
+                            <span class="product-price">₹1,599</span>
+                        </div>
+                        <p class="product-desc">Sculptural multi-height layered column candle set styled beautifully in soft, dreamy pastel color blocks.</p>
+                        <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram-messenger"></i> Order via DM</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="our-story" class="story-section">
+            <div class="story-container">
+                
+                <div class="story-text-content">
+                <span class="story-tagline">Behind the Glow</span>
+                <h2 class="story-heading">Crafting warmth, one minimalist flame at a time.</h2>
+                <p class="story-paragraph">
+                    House Light Decor began with a simple philosophy: to translate fleeting architectural spaces, cozy afternoon rays, and crisp oceanic memories into tangible, hand-poured sensory experiences. 
+                </p>
+                <p class="story-paragraph">
+                    Each artisanal piece is meticulously engineered with sustainable soy-coconut wax blends, premium non-toxic botanical extractions, and lead-free cotton wicks. We celebrate the beauty of slow living through subtle textures and minimalist palettes that elevate your spaces organically.
+                </p>
+                <div class="story-action">
+                    <a href="#catalog" class="btn-primary">Explore Our Craft</a>
+                </div>
+                </div>
+
+                <div class="story-graphic-display">
+                <div class="story-img-frame primary-frame">
+                    <img src="our_story.jpg" alt="Artisanal Candle Studio" class="story-img">
+                </div>
+                <div class="story-img-frame secondary-frame">
+                    <img src="tulips.jpg" alt="Handmade Wax Elements" class="story-img">
+                </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="reviews">
+            <div class="reviews-header reveal">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">Customer Love</h2>
+            </div>
+            
+            <div class="reviews-track-wrap reveal">
+                <div class="reviews-track">
+                    <div class="review-card">
+                        <div class="review-top">
+                            <div class="review-avatar av1">AM</div>
+                            <div>
+                                <div class="review-name">Ananya M.</div>
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-text">"The scent throw fills up my entire living room completely! The rose teddy bear design looks so stunning and luxury-crafted."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-top">
+                            <div class="review-avatar av2">DK</div>
+                            <div>
+                                <div class="review-name">Diya K.</div>
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Obsessed with the custom floral cups! They arrived securely and flawlessly packed all the way from New Delhi."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-top">
+                            <div class="review-avatar av3">KS</div>
+                            <div>
+                                <div class="review-name">Kabir S.</div>
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Seamless customization options and extremely helpful interaction via DMs. Truly professional execution."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-top">
+                            <div class="review-avatar av1">AM</div>
+                            <div>
+                                <div class="review-name">Ananya M.</div>
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-text">"The scent throw fills up my entire living room completely! The rose teddy bear design looks so stunning and luxury-crafted."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-top">
+                            <div class="review-avatar av2">DK</div>
+                            <div>
+                                <div class="review-name">Diya K.</div>
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Obsessed with the custom floral cups! They arrived securely and flawlessly packed all the way from New Delhi."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-top">
+                            <div class="review-avatar av3">KS</div>
+                            <div>
+                                <div class="review-name">Kabir S.</div>
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Seamless customization options and extremely helpful interaction via DMs. Truly professional execution."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="faq-inner">
+                <div class="faq-header reveal">
+                    <span class="section-subtitle">Answering Your Inquiries</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+                
+                <div class="faq-list">
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>Do you customize candles for corporate events or weddings?</span>
+                            <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="faq-answer">
+                            Yes, we specialize in bespoke candle designs for large events, corporate gifting orders, and wedding favors tailored specifically to your chosen aesthetic and theme parameters.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>How do I place an order?</span>
+                            <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="faq-answer">
+                            Orders are processed directly through Instagram DMs! Simply click any "Order via DM" link across our catalog to share your preference and design selections with us.
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <div class="faq-question">
+                            <span>Where do you ship from?</span>
+                            <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="faq-answer">
+                            Everything is curated, packed safely, and shipped directly from our primary candle workshop based in New Delhi, India.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="footer-cta-block reveal">
+            <h2 class="footer-cta-title">Want a bespoke creation? Let's chat!</h2>
+            <div class="footer-cta-actions">
+                <a href="https://ig.me/m/houselightdecor" target="_blank" class="btn btn-insta"><i class="fab fa-instagram-messenger"></i> Order Now via DM</a>
+                <a href="https://www.instagram.com/houselightdecor/" target="_blank" class="btn btn-secondary"><i class="fab fa-instagram"></i> Follow Us on Instagram</a>
+            </div>
+        </div>
+
+        <div class="footer-grid reveal">
+            <div class="contact-form-wrapper">
+                <h3>Drop a Message</h3>
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <input type="text" class="form-input" placeholder="Your Name" required>
+                    <input type="email" class="form-input" placeholder="Your Email" required>
+                    <textarea class="form-input full-width" placeholder="Tell us about your bulk orders or custom design needs..." required></textarea>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+
+            <div class="footer-info">
+                <div class="brand-meta">
+                    <h2>House Light Decor</h2>
+                    <p>Artisanal Luxury Custom Wax Studio</p>
+                </div>
+                <ul class="contact-details">
+                    <li><i class="fas fa-map-marker-alt"></i> New Delhi, India</li>
+                    <li><i class="fas fa-envelope"></i> hello@houselightdecor.com</li>
+                </ul>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/houselightdecor/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:your_email@example.com" target="_blank" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-bar">
+            <p>&copy; 2026 House Light Decor. All Rights Reserved.</p>
+            <p>Designed with ✨ for Pinterest Aesthetic Luxury</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. SCROLL REVEAL INTERSECTION OBSERVER
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.05 });
+        revealElements.forEach(el => observer.observe(el));
+
+        // 2. FAQ ACCORDION ENGINE
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const questionTrigger = item.querySelector('.faq-question');
+            questionTrigger.addEventListener('click', () => {
+                const isOpen = item.classList.contains('open');
+                
+                // Close other open FAQ panels smoothly
+                faqItems.forEach(i => {
+                    if(i !== item) {
+                        i.classList.remove('open');
+                    }
+                });
+                
+                // Toggle active state on clicked panel
+                if (isOpen) {
+                    item.classList.remove('open');
+                } else {
+                    item.classList.add('open');
+                }
+            });
+        });
+
+        // 3. MOBILE MENU TOGGLE LOGIC
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('open');
+            navMenu.classList.toggle('open');
+        });
+
+        // Close menu automatically when any link inside drawer is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                navMenu.classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>
